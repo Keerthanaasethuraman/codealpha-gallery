@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> CODEALPHA Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>My Image Gallery</h1>
+
+  <div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+  </div>
+
+  <div class="gallery">
+    <img src="https://picsum.photos/id/1015/600/400" class="nature">
+    <img src="https://picsum.photos/id/1016/600/400" class="nature">
+    <img src="https://picsum.photos/id/1011/600/400" class="city">
+    <img src="https://picsum.photos/id/1025/600/400" class="city">
+    <img src="https://picsum.photos/id/1003/600/400" class="nature">
+    <img src="https://picsum.photos/id/1035/600/400" class="city">
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <span class="nav prev">&#10094;</span>
+    <img id="lightbox-img">
+    <span class="nav next">&#10095;</span>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
